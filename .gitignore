@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local data and generated runtime artifacts
+release/
+outputs/
+code/outputs/
+code/checkpoints/
+checkpoints/
+logs/
+runs/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+*.safetensors
+
+# Secrets and local configuration
+.env
+.env.*
+*.key
+id_rsa
+id_ed25519
+
+# Archives generated during packaging
+*.zip
+*.tar
+*.tar.gz
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

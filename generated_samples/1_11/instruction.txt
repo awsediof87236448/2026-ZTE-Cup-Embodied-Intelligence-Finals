@@ -1,0 +1,1 @@
+Pick up the Sprite and place it into the box.
